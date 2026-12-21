@@ -119,6 +119,24 @@
         "type": "github"
       }
     },
+    "net-merge": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1794213555,
+        "narHash": "sha256-86RwbD9qoX9fPIq89CK9nysqChdmIYNFqxjVlVN30MA=",
+        "owner": "net-merge",
+        "repo": "net-merge",
+        "rev": "2b333a3ad820996ba337588adfa8f7259a45baec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "net-merge",
+        "repo": "net-merge",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1736320768,
@@ -136,6 +154,22 @@
       }
     },
     "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1791734076,
+        "narHash": "sha256-i5qk1kLiit98rRbh1AXmWBNT9QXC/y4l5Wk/u5EdpDQ=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "7fd4004d0511991fff3a0524856a9be09e28c5f0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1738919172,
         "narHash": "sha256-2bXjNsSxEbFzG8c+ABCQI+hly6Mxm0ERWe4hBlWJ9Ak=",
@@ -156,7 +190,8 @@
         "flake-utils": "flake-utils",
         "home-manager": "home-manager",
         "iwmenu": "iwmenu",
-        "nixpkgs": "nixpkgs_2",
+        "net-merge": "net-merge",
+        "nixpkgs": "nixpkgs_3",
         "scls": "scls"
       }
     },

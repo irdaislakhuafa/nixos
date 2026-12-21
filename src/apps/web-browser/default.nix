@@ -2,7 +2,7 @@
 {
   environment.systemPackages = with pkgs; [
     # google-chrome
-    brave
+    # brave
     # qutebrowser
     # gst_all_1.gstreamer
     # gst_all_1.gst-plugins-base

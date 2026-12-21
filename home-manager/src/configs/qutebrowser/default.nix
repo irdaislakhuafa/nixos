@@ -12,7 +12,12 @@ in
 
 {
   nixpkgs.overlays = [
-    (final: prev: { qutebrowser = pinnedPkgs.qutebrowser.override { enableWideVine = true; }; })
+    (final: prev: {
+      qutebrowser = pinnedPkgs.qutebrowser.override {
+        enableWideVine = true;
+        enableVulkan = true;
+      };
+    })
   ];
   home.sessionVariables = {
     LD_LIBRARY_PATH = "${pkgs.wayland}/lib:$LD_LIBRARY_PATH";
@@ -221,6 +226,8 @@ in
       # image inversion": qutebrowser default settings.
       # Type: Bool
       colors.webpage.darkmode.enabled = false;
+
+      qt.force_software_rendering = "chromium";
     };
   };
 }

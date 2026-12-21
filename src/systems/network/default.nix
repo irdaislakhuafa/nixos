@@ -86,4 +86,8 @@
       }
     ];
   };
+
+  programs.net-merge = {
+    enable = true;
+  };
 }
