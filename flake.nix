@@ -26,6 +26,8 @@
     flake-utils = {
       url = "github:numtide/flake-utils";
     };
+
+    net-merge.url = "github:net-merge/net-merge";
   };
 
   outputs =
@@ -39,6 +41,7 @@
             ./hardware-configuration.nix
             ./configuration.nix
             inputs.home-manager.nixosModules.home-manager
+            inputs.net-merge.nixosModules.default
           ];
           specialArgs = { inherit inputs; };
         };

@@ -168,7 +168,7 @@ in
     daemon = {
       settings = {
         "data-root" = dataRootDir;
-        "dns" = [ ];
+        # "dns" = [ "1.1.1.1" "8.8.8.8" ];
         "group" = "docker";
         "hosts" = [ "fd://" ];
         "live-restore" = true;
@@ -180,7 +180,7 @@ in
         #     "size" = 24;
         #   }
         # ];
-        "bip" = "100.100.0.1/16";
+        # "bip" = "100.100.0.1/16";
       };
     };
   };
